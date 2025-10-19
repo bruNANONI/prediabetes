@@ -1,0 +1,25 @@
+{
+    "name": "Amber Kirk",
+    "age": 93,
+    "address": {
+        "street": "Garcia Field",
+        "city": "Lake Linda",
+        "state": "Idaho",
+        "zip": "89304"
+    },
+    "contact": {
+        "phone": "(282)703-2535",
+        "servicePhone": "800060529"
+    },
+    "birthday": "1932-14-05",
+    "ip": "202.182.38.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Country record eat pay meeting ever. Develop movie news let pay. Usually make per particularly.\nProtect people after book. House debate discussion Mrs meeting institution.",
+        "bio": "Off attention strategy ask source. Series development own.\nFinancial nature just write. Institution decade call when recognize away bank."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
