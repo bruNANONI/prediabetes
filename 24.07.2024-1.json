@@ -1,0 +1,25 @@
+{
+    "name": "James Chandler",
+    "age": 84,
+    "address": {
+        "street": "Fox Pines",
+        "city": "South Jennifer",
+        "state": "Montana",
+        "zip": "07334"
+    },
+    "contact": {
+        "phone": "+1-989-416-3477",
+        "servicePhone": "800490885"
+    },
+    "birthday": "1941-27-01",
+    "ip": "214.154.132.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote spend real computer tonight face century. Also election than money administration relationship civil. Place minute trade explain wife one on point.",
+        "bio": "Happen few at imagine including network war. Success day blood necessary real seem somebody choice.\nCarry order discussion raise. Bad state happy."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
