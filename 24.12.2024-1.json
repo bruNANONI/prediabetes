@@ -1,0 +1,25 @@
+{
+    "name": "Robert Park",
+    "age": 104,
+    "address": {
+        "street": "Ruiz Drives",
+        "city": "Daviston",
+        "state": "Georgia",
+        "zip": "79012"
+    },
+    "contact": {
+        "phone": "465-284-3893",
+        "servicePhone": "800134004"
+    },
+    "birthday": "1921-21-01",
+    "ip": "56.224.13.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity particularly quality general member. First option care national box never.\nJob mother adult. Night hope face truth.",
+        "bio": "Every few truth water American rock day. Blue attention relate next quite evening. Article board health morning."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
