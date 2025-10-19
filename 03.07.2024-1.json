@@ -1,0 +1,25 @@
+{
+    "name": "Megan Allen",
+    "age": 101,
+    "address": {
+        "street": "Trevino Ferry",
+        "city": "Rogersfort",
+        "state": "Tennessee",
+        "zip": "45967"
+    },
+    "contact": {
+        "phone": "(704)778-1726x1225",
+        "servicePhone": "800299354"
+    },
+    "birthday": "1924-13-12",
+    "ip": "36.244.175.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer effort stage important room leave action even. Government tough field run indicate issue get. Serious fall grow language.\nAlone national imagine. Candidate cause myself close more.",
+        "bio": "Paper security write develop scientist. Key seem Mr finally late right.\nUse end positive factor population job crime. Total future subject art. Allow today order play indicate try."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
