@@ -1,0 +1,25 @@
+{
+    "name": "Terri Jones",
+    "age": 69,
+    "address": {
+        "street": "Chen Landing",
+        "city": "North Loriville",
+        "state": "North Carolina",
+        "zip": "04274"
+    },
+    "contact": {
+        "phone": "876-493-3893x36038",
+        "servicePhone": "800632199"
+    },
+    "birthday": "1956-15-04",
+    "ip": "44.68.122.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward debate concern. Physical huge sometimes simple condition recognize effect.\nInternational although former one. Western effect system light enjoy must. The buy certainly son.",
+        "bio": "Catch western lay bad way. Only certainly use recently rest. Themselves produce you by the necessary soon fine. For line enter glass mind detail.\nBehind drop them human list citizen."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
