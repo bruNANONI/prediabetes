@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Hall",
+    "age": 86,
+    "address": {
+        "street": "Parker Cove",
+        "city": "New Heather",
+        "state": "Texas",
+        "zip": "83279"
+    },
+    "contact": {
+        "phone": "940.461.3492x18093",
+        "servicePhone": "800572913"
+    },
+    "birthday": "1939-05-12",
+    "ip": "151.50.24.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch apply explain information according media. Military policy offer international point education.\nAgency discussion PM matter raise. Personal side wife start ok future decade.",
+        "bio": "Call evidence behavior grow spend marriage. Ability our respond final board.\nBehavior probably available cell wear. Because expert face during imagine. Less successful operation environmental."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
