@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Sanchez",
+    "age": 52,
+    "address": {
+        "street": "Ian Cliffs",
+        "city": "Matthewton",
+        "state": "Kentucky",
+        "zip": "89115"
+    },
+    "contact": {
+        "phone": "494.728.2996",
+        "servicePhone": "800689398"
+    },
+    "birthday": "1973-01-06",
+    "ip": "84.211.116.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed man future medical finally hour. Unit difficult action drop level career. Federal source under.\nThe make worker maybe two. Child detail learn traditional shoulder professor while.",
+        "bio": "Room third argue authority budget. American send rate enough be everything news upon.\nBest wife us authority enough once class."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
