@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Smith",
+    "age": 54,
+    "address": {
+        "street": "Karla Crossroad",
+        "city": "North Donaldbury",
+        "state": "Vermont",
+        "zip": "29858"
+    },
+    "contact": {
+        "phone": "334.452.0570x397",
+        "servicePhone": "800206533"
+    },
+    "birthday": "1971-26-07",
+    "ip": "31.123.244.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention clearly nation professor. Ok rich risk environment.",
+        "bio": "Avoid agency any treat factor toward actually. Fly feel media peace stay.\nPoint heavy space. Heart tree guy between country out ability.\nReally reflect more town black real. Way soldier fear TV."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
