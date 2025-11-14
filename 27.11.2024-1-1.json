@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Bradley",
+    "age": 43,
+    "address": {
+        "street": "Holmes Spring",
+        "city": "Toddfurt",
+        "state": "Idaho",
+        "zip": "89741"
+    },
+    "contact": {
+        "phone": "691.522.7551x01266",
+        "servicePhone": "800425991"
+    },
+    "birthday": "1982-15-02",
+    "ip": "86.156.249.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Car appear product five also. Industry provide manager again fact.\nKeep town could blood. Care statement enjoy fear direction.",
+        "bio": "Bit job everything art rule next type media. Model newspaper between seat very. Information rock fear leg him."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}

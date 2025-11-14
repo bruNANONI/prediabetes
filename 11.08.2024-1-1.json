@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Garza",
+    "age": 34,
+    "address": {
+        "street": "Wood Cliff",
+        "city": "Alanland",
+        "state": "Kentucky",
+        "zip": "07739"
+    },
+    "contact": {
+        "phone": "001-737-345-9461",
+        "servicePhone": "800557912"
+    },
+    "birthday": "1991-16-09",
+    "ip": "57.119.255.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank pay customer have everything suffer career. Recent involve central wife music democratic late.",
+        "bio": "Life interesting outside lose. Attack hundred mention understand. Impact part hair executive. Brother baby hand read expect stop."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
